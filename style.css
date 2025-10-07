@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* [type="checkbox"]  */
+
+body {
+  padding: 40px 40px;
+  display: flex;
+  column-gap: 140px;
+  background-color: bisque;
+
+}
+
+.toggle__inp {
+    position: relative;
+  display: inline-block;
+  width: 150px;
+  height: 40px;
+  background-color: #565656;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.toggle__circle {
+  position: absolute;
+  bottom: -7px;
+  left: 5px;
+  display: inline-block;
+  width: 55px;
+  height: 55px;
+  background-color: #fff;
+  border-radius: 50%;
+  transition: .3s;
+  box-shadow: 8px 9px 36px -6px rgba(34, 60, 80, 0.47);
+
+}
+
+#toggle:checked+.toggle__inp {
+  background-color: blue;
+
+}
+
+#toggle:checked+.toggle__inp>.toggle__circle {
+  left: 90px;
+}
+
+
+
+.choice__inp {
+  display: inline-block;
+}
+
+.choice__inp > #choice {
+  display: none;
+}
+
+.choice__inp > .checkbox2 {
+  display: block;
+   width: 50px;
+  height: 50px;
+  background-color: gray;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+  border-radius: 4px;
+ 
+
+}
+
+.choice__inp #choice:checked ~ div {
+  background-image: url('./icon.svg');
+ 
+}
+
+
+.test 
+{
+  display: none;
+
+}
+
+.test + span {
+  border: 2px solid #00ff99;
+  display: inline-block;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+}
+
+.test + span {
+  border-radius: 70%;
+
+}
+
+.test:checked + span {
+  background: #00ff99;
+}
